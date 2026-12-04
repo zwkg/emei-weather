@@ -5,25 +5,25 @@
   {
    "short": "报国寺",
    "elev": 536,
-   "temp": 13,
+   "temp": 14,
    "src": "实测"
   },
   {
    "short": "万年寺",
    "elev": 1014,
-   "temp": 11,
+   "temp": 13,
    "src": "插值"
   },
   {
    "short": "雷洞坪",
    "elev": 2430,
-   "temp": 5,
+   "temp": 9,
    "src": "插值"
   },
   {
    "short": "金顶",
    "elev": 3077,
-   "temp": 3,
+   "temp": 8,
    "src": "实测"
   }
  ],
