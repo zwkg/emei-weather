@@ -1,11 +1,11 @@
 {
- "date": "2026-12-11",
- "week": "周五",
+ "date": "2026-12-12",
+ "week": "周六",
  "spots": [
   {
    "short": "报国寺",
    "elev": 536,
-   "temp": 10,
+   "temp": 9,
    "src": "实测"
   },
   {
@@ -30,18 +30,18 @@
  "cal": {
   "term": "大雪",
   "termDate": "12/7",
-  "termIn": 4,
+  "termIn": 5,
   "termIsToday": false,
   "nextTerm": "冬至",
-  "nextTermIn": 11,
+  "nextTermIn": 10,
   "holiday": null,
   "nextHoliday": {
    "name": "元旦",
    "date": "1/1",
-   "days": 21,
+   "days": 20,
    "total": 3
   },
-  "daysToNewYear": 21,
+  "daysToNewYear": 20,
   "inNewYearHoliday": false
  }
 }
