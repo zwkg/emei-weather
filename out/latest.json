@@ -1,47 +1,47 @@
 {
- "date": "2026-12-23",
- "week": "周三",
+ "date": "2026-12-24",
+ "week": "周四",
  "spots": [
   {
    "short": "报国寺",
    "elev": 536,
-   "temp": 7,
-   "src": "实测"
+   "temp": 9,
+   "src": "推算"
   },
   {
    "short": "万年寺",
    "elev": 1014,
-   "temp": 5,
-   "src": "插值"
+   "temp": 6,
+   "src": "推算"
   },
   {
    "short": "雷洞坪",
    "elev": 2430,
    "temp": -1,
-   "src": "插值"
+   "src": "推算"
   },
   {
    "short": "金顶",
    "elev": 3077,
-   "temp": -3,
-   "src": "实测"
+   "temp": -5,
+   "src": "推算"
   }
  ],
  "cal": {
   "term": "冬至",
   "termDate": "12/22",
-  "termIn": 1,
+  "termIn": 2,
   "termIsToday": false,
   "nextTerm": "小寒",
-  "nextTermIn": 13,
+  "nextTermIn": 12,
   "holiday": null,
   "nextHoliday": {
    "name": "元旦",
    "date": "1/1",
-   "days": 9,
+   "days": 8,
    "total": 3
   },
-  "daysToNewYear": 9,
+  "daysToNewYear": 8,
   "inNewYearHoliday": false
  }
 }
